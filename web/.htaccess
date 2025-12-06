@@ -5,9 +5,9 @@
 # RewriteRule . index.php [L]
 
 # Set document root to be "basic/web"
-DocumentRoot "yii2learn/web"
+DocumentRoot "yii2/web"
 
-<Directory "yii2learn/web">
+<Directory "yii2/web">
     # use mod_rewrite for pretty URL support
     RewriteEngine on
     
